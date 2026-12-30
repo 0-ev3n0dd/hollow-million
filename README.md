@@ -1,1 +1,22 @@
-# hollow-million
+# Hollow Million
+
+[Play Hollow Million](https://0-ev3n0dd.github.io/hollow-million/) · [Credits and licenses](credits.txt)
+
+The original Hollow Million game pack running in the single-threaded Godot 4.7.2 web player. Use a desktop browser with WebGL 2 and hardware acceleration. Click inside the game for mouse control and audio. Saves stay in the current browser profile.
+
+| Action | Keyboard and mouse | Gamepad |
+| --- | --- | --- |
+| Move and look | WASD and mouse | Sticks |
+| Light attack | Hold left mouse | X |
+| Heavy attack | Right mouse | Y |
+| Jump, double jump, enemy step | Space | A |
+| Dash or hold to sprint | Shift | B or LT |
+| Skills | Q, E, R, G | LB, RB, RT, D-pad up |
+| Special and ultimate | F, T | D-pad right, L3 |
+| Lock on | X or middle mouse | R3 |
+| Chain list | C | D-pad down |
+| Skill tree and pause | Tab, Esc | Back, Start |
+
+Try Q then E for Twin Fang. For an aerial combo, use a light attack and hold heavy to follow the enemy up. Jump on an airborne Hollow to reset your air actions.
+
+To host a local copy, run `python -m http.server 8000` in the extracted site folder and open http://localhost:8000/.
