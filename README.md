@@ -26,6 +26,10 @@ The Hollow Million game pack running in the single-threaded Godot 4.7.2 web play
 - **Break his guard**, then press heavy to send him through the scenery instead.
 - At two thirds and one third of his health he **awakens**.
 
+## The ending
+
+At 999,999 kills one Hollow is left. Walk up to it. What it becomes takes two fights, and the count stays at 1 until both are won. To see it straight away, open the [ending preview](https://0-ev3n0dd.github.io/hollow-million/?ending); it uses its own save slot. Space skips a scene.
+
 ## Tips
 
 Try Q then E for Twin Fang. For an aerial combo, use a light attack and hold heavy to follow the enemy up. Jump on an airborne Hollow to reset your air actions.
