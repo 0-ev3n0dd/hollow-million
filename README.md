@@ -14,7 +14,8 @@ The Hollow Million game pack running in the single-threaded Godot 4.7.2 web play
 | Deflect; slide while sprinting | V | LT |
 | Skills | Q, E, R, G | LB, RB, RT, D-pad up |
 | Special and ultimate | F, T | D-pad right, L3 |
-| Lock on | X or middle mouse | R3 |
+| Rift Hook, once Garm is beaten | Middle mouse | D-pad left |
+| Lock on | X | R3 |
 | Chain list | C | D-pad down |
 | Skill tree and relics (C switches), pause | Tab, Esc | Back, Start |
 
@@ -25,6 +26,8 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 - **Keep moving:** hold a direction and he runs through his own swings, bending the way you point. A swing closes the gap to a Hollow up to about 6.5 m in front of him. Once a cut lands you can jump straight out of it.
 - **Vault:** run or dash at walls, cars, rubble and steps up to about 2.4 m and he goes over at full speed. Just miss a roof and he **grabs the edge** and flips up.
 - **Flow:** hold a direction through a long drop and he rolls out of it at full speed. Push another way during a dash and it bends. Rend Fang, Gravity Well and Twin Fang go off on the run, and skills hand your speed back when they end.
+- **Lines:** fourteen to ride in every district, drawn on the map. Run up a low end or drop onto one, then attack, cast or jump off whenever you like. Power lines shock what is below, mooring chains throw you off their far end, foundry pipes boost you if you jump at a steam vent, bridges of light appear when you strike one of their crystals, and prison chains run faster toward the throne.
+- **Rift Hook:** beat Garm to take it. Look at a roof, a captain or Warden, a great sword or a line and throw: you fly after it. With none of those in view it drags in a group of Hollows. Two charges, refilled by a wall run, a line or an enemy step.
 - **Dash jump:** jump during a dash or a sprint. **Slide:** deflect button while sprinting.
 - **Wall run:** jump along a wall, or straight at one to run up it. Jump kicks off.
 - **Momentum:** every dash, jump, slide, wall run and wall kick adds to the speed you already have. Mix them to go fastest; jump right as you land to keep it all. Past 26 m/s you go straight through Hollows.
