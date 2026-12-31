@@ -27,6 +27,10 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 - **Momentum:** every dash, jump, slide, wall run and wall kick adds to the speed you already have. Mix them to go fastest; jump right as you land to keep it all. Past 26 m/s you go straight through Hollows.
 - Roofs and floors can be stood on, and rings of broken stone throw you skyward.
 
+## The hero
+
+He has a new model in the same cel-shaded style, with a face that reacts in fights. His coat, scarf and hair are simulated: they stream when he runs, flare when he spins and settle when he stops. His animations carry momentum from one move into the next, and the double jump is a somersault.
+
 ## Wardens, captains and relics
 
 - Five Wardens, one per district: **Garm** the gate hound, **Neris** the sea serpent, **Ashur** the furnace drake, **Viola** the mirror duellist and **Malik** the six-armed executioner. Meet one straight away: [1](https://0-ev3n0dd.github.io/hollow-million/?warden=1) · [2](https://0-ev3n0dd.github.io/hollow-million/?warden=2) · [3](https://0-ev3n0dd.github.io/hollow-million/?warden=3) · [4](https://0-ev3n0dd.github.io/hollow-million/?warden=4) · [5](https://0-ev3n0dd.github.io/hollow-million/?warden=5). These use a spare save slot.
