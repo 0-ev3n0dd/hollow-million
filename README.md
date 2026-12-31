@@ -9,7 +9,7 @@ The Hollow Million game pack running in the single-threaded Godot 4.7.2 web play
 | Move and look | WASD and mouse | Sticks |
 | Light attack | Hold left mouse | X |
 | Heavy attack | Right mouse | Y |
-| Jump, double jump, enemy step, wall jump | Space | A |
+| Jump (tap for a hop, hold for full height), double jump, enemy step, wall jump | Space | A |
 | Dash or hold to sprint | Shift | B |
 | Deflect; slide while sprinting | V | LT |
 | Skills | Q, E, R, G | LB, RB, RT, D-pad up |
@@ -22,6 +22,8 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 
 ## Getting about
 
+- **Keep moving:** hold a direction and he runs through his own swings, bending the way you point. A swing closes the gap to a Hollow up to about 6.5 m in front of him. Once a cut lands you can jump straight out of it.
+- **Vault:** run or dash at walls, cars, rubble and steps up to about 2.4 m and he goes over at full speed. Just miss a roof and he **grabs the edge** and flips up.
 - **Dash jump:** jump during a dash or a sprint. **Slide:** deflect button while sprinting.
 - **Wall run:** jump along a wall, or straight at one to run up it. Jump kicks off.
 - **Momentum:** every dash, jump, slide, wall run and wall kick adds to the speed you already have. Mix them to go fastest; jump right as you land to keep it all. Past 26 m/s you go straight through Hollows.
