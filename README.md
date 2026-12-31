@@ -9,14 +9,26 @@ The Hollow Million game pack running in the single-threaded Godot 4.7.2 web play
 | Move and look | WASD and mouse | Sticks |
 | Light attack | Hold left mouse | X |
 | Heavy attack | Right mouse | Y |
-| Jump, double jump, enemy step | Space | A |
+| Jump, double jump, enemy step, wall jump | Space | A |
 | Dash or hold to sprint | Shift | B |
-| Deflect a boss's blade | V | LT |
+| Deflect; slide while sprinting | V | LT |
 | Skills | Q, E, R, G | LB, RB, RT, D-pad up |
 | Special and ultimate | F, T | D-pad right, L3 |
 | Lock on | X or middle mouse | R3 |
 | Chain list | C | D-pad down |
-| Skill tree and pause | Tab, Esc | Back, Start |
+| Skill tree and relics (C switches), pause | Tab, Esc | Back, Start |
+
+## Getting about
+
+- **Dash jump:** jump during a dash or a sprint. **Slide:** deflect button while sprinting.
+- **Wall run:** jump along a wall, or straight at one to run up it. Jump kicks off.
+- Roofs and floors can be stood on, and rings of broken stone throw you skyward.
+
+## Wardens, captains and relics
+
+- Five Wardens, one per district: **Garm** the gate hound, **Neris** the sea serpent, **Ashur** the furnace drake, **Viola** the mirror duellist and **Malik** the six-armed executioner. Meet one straight away: [1](https://0-ev3n0dd.github.io/hollow-million/?warden=1) · [2](https://0-ev3n0dd.github.io/hollow-million/?warden=2) · [3](https://0-ev3n0dd.github.io/hollow-million/?warden=3) · [4](https://0-ev3n0dd.github.io/hollow-million/?warden=4) · [5](https://0-ev3n0dd.github.io/hollow-million/?warden=5). These use a spare save slot.
+- **Captains** hold the posts marked with red dots on the map. Each kind has one thing that beats it. Stun one, then press heavy to execute it.
+- **Relics** change your skills: one blade, one mantle, one sigil. Wardens carry five, vaults hold five and monuments give five. Nothing drops at random; the Relics screen says where each one is.
 
 ## Boss duels
 
