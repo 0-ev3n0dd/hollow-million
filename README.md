@@ -24,10 +24,13 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 
 - **Keep moving:** hold a direction and he runs through his own swings, bending the way you point. A swing closes the gap to a Hollow up to about 6.5 m in front of him. Once a cut lands you can jump straight out of it.
 - **Vault:** run or dash at walls, cars, rubble and steps up to about 2.4 m and he goes over at full speed. Just miss a roof and he **grabs the edge** and flips up.
+- **Flow:** hold a direction through a long drop and he rolls out of it at full speed. Push another way during a dash and it bends. Rend Fang, Gravity Well and Twin Fang go off on the run, and skills hand your speed back when they end.
 - **Dash jump:** jump during a dash or a sprint. **Slide:** deflect button while sprinting.
 - **Wall run:** jump along a wall, or straight at one to run up it. Jump kicks off.
 - **Momentum:** every dash, jump, slide, wall run and wall kick adds to the speed you already have. Mix them to go fastest; jump right as you land to keep it all. Past 26 m/s you go straight through Hollows.
 - Roofs and floors can be stood on, and rings of broken stone throw you skyward.
+
+- **Camera:** it leans into your run and dips when you land, but never turns your view. **Camera motion** in Settings scales it, down to off.
 
 ## The hero
 
