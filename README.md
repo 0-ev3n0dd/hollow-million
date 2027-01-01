@@ -41,6 +41,8 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 | hold H | Charged Cleave | the longer you hold it the further it splits the ground |
 
 **Variety:** ending two strings the same way is worth less each time (70%, 50%, 38%). A different ending each time adds 25%, up to double. The finisher's name and its bonus show under the hit counter.
+**The blue bar** under your health is what skills run on, and only the sword fills it: every cut a little, a finished combo the most, and perfect dodges, deflects and enemy steps too. Kills made by skills, the Comet or your Echoes give nothing back. Each skill shows its price.
+**Follow up:** cast within about a second of a finisher landing and that skill costs half and hits 35% harder. The bar turns gold and a small line over his head shows how long you have. Zero Hour keeps its own gauge, everything is free while its finisher window is open, and boss powers never cost anything. **Deep Reserve** in the skill tree makes the bar longer.
 **In the air a tap keeps you up, a hold brings you down.** L L L keeps them at your height; L L H spikes them into the ground while you stay. H H H is a wide cleave, a rising cut that takes them with you, and a drive straight down. **Hold H** and he winds up a crash, aimed where you look: the longer you hold, the bigger the crater. Hold slide to come out of it sliding; a dash calls it off. Jump on an airborne Hollow to reset your air actions.
 **How they take it:** Hollows flinch, stagger, get thrown, held up, slammed, lie there and get up. They only stay in the air while you keep cutting, and then they drop at full speed. Brutes keep their feet until they are half beaten.
 
