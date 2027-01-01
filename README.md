@@ -35,6 +35,17 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 
 - **Camera:** it leans into your run and dips when you land, but never turns your view. **Camera motion** in Settings scales it, down to off.
 
+## What the Wardens leave you
+Each Warden leaves a new way to move. Only the hook has a button of its own.
+
+| From | | How |
+|---|---|---|
+| Garm | **Rift Hook** | See above |
+| Neris | **Riptide** | Slide and keep the button held to ride a wave. It slows by itself, and every Hollow it takes gives some speed back. It carries you up the front of a building onto the roof. Jump sends it on without you, heavy crashes it |
+| Ashur | **Cinder Wings** | Hold jump while falling and fly where you look: down for speed, up for height. Embers burn what is below. Heavy dive-bombs, and the higher you start the bigger the crater |
+| Viola | **Shatterstep** | Dash in the air, then jump: you kick off a pane of glass whichever way you push, at full speed. Two before you land |
+| Malik | **Black Comet** | Speed. From 26 m/s the army is torn off the ground and follows you, up to about 40,000 flat out. Let go of the movement keys and it goes past you as a tidal wave; heavy from the air is a meteor; light swings it round you. The full pull takes about 40 seconds to come back |
+
 ## The hero
 
 He has a new model in the same cel-shaded style, with a face that reacts in fights. His coat, scarf and hair are simulated: they stream when he runs, flare when he spins and settle when he stops. His animations carry momentum from one move into the next, and the double jump is a somersault.
