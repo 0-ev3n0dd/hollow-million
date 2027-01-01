@@ -11,12 +11,13 @@ The Hollow Million game pack running in the single-threaded Godot 4.7.2 web play
 | Heavy attack | Right mouse | Y |
 | Jump (tap for a hop, hold for full height), double jump, enemy step, wall jump | Space | A |
 | Dash or hold to sprint | Shift | B |
-| Deflect; slide while sprinting | V | LT |
+| Slide | C | LT while sprinting |
+| Deflect | V | LT |
 | Skills | Q, E, R, G | LB, RB, RT, D-pad up |
 | Special and ultimate | F, T | D-pad right, L3 |
 | Rift Hook, once Garm is beaten | Middle mouse | D-pad left |
-| Lock on | X | R3 |
-| Chain list | C | D-pad down |
+| Lock on / let go | X | R3 |
+| Chain list | B | D-pad down |
 | Skill tree and relics (C switches), pause | Tab, Esc | Back, Start |
 
 Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse and gamepad. The prompts in the game follow your keys. Ctrl, the F keys and the side mouse buttons belong to the browser and cannot be used here.
@@ -28,7 +29,10 @@ Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse
 - **Flow:** hold a direction through a long drop and he rolls out of it at full speed. Push another way during a dash and it bends. Rend Fang, Gravity Well and Twin Fang go off on the run, and skills hand your speed back when they end.
 - **Lines:** fourteen to ride in every district, drawn on the map. Run up a low end or drop onto one, then attack, cast or jump off whenever you like. Power lines shock what is below, mooring chains throw you off their far end, foundry pipes boost you if you jump at a steam vent, bridges of light appear when you strike one of their crystals, and prison chains run faster toward the throne.
 - **Rift Hook:** beat Garm to take it. Look at a roof, a captain or Warden, a great sword or a line and throw: you fly after it. With none of those in view it drags in a group of Hollows. Two charges, refilled by a wall run, a line or an enemy step.
-- **Dash jump:** jump during a dash or a sprint. **Slide:** deflect button while sprinting.
+- **Dash jump:** jump during a dash or a sprint. **Slide:** its own key, on the move or standing still. In the air it drops you into a slide. Jump out of it at any point for a full dash jump.
+- **Everything into everything:** any move goes straight into any other at the speed you had.
+- **Aiming:** attacks and skills go where the camera looks, up and down too when you are in the air. Movement keys only move. **Attacks follow the camera** in Settings turns this off.
+- **Lock-on:** takes the captain or Warden nearest the middle of your view and keeps you both in the picture. The mouse does nothing until you press it again or the target falls.
 - **Wall run:** jump along a wall, or straight at one to run up it. Jump kicks off.
 - **Momentum:** every dash, jump, slide, wall run and wall kick adds to the speed you already have. Mix them to go fastest; jump right as you land to keep it all. Past 26 m/s you go straight through Hollows.
 - Roofs and floors can be stood on, and rings of broken stone throw you skyward.
