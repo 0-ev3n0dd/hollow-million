@@ -22,6 +22,30 @@ The Hollow Million game pack running in the single-threaded Godot 4.7.2 web play
 
 Change any of these except pause in **Settings > Keybinds**, for keyboard, mouse and gamepad. The prompts in the game follow your keys. Ctrl, the F keys and the side mouse buttons belong to the browser and cannot be used here.
 
+## Combos
+
+**Combos** (L is light, H is heavy). Lights build, and a heavy after any of them ends the string with its own job. Heavies build too, and a light ends those:
+
+| | | |
+|---|---|---|
+| L L L L L | Cleaver | cuts down what is in front |
+| L H | Launcher | lifts them (**hold H to go up with them**) |
+| L L H | Guard Breaker | a flurry, hardest on a captain's or a Warden's guard |
+| L L L H | Wide Blow | clears the space around you |
+| L L L L H | Vortex | drags the crowd in, then throws it up |
+| L L L L L H | Ground Slam | the biggest crater a light string has |
+| H H H H | Earthbreaker | thrust, sweep, a split down the road, then the whole street |
+| H L | Draw Cut | straight through the line and out the other side |
+| H H L | Whirlwind | hold L to keep spinning, and steer it |
+| H H H L | Blade Waves | three waves, far ahead |
+| hold H | Charged Cleave | the longer you hold it the further it splits the ground |
+
+**Variety:** ending two strings the same way is worth less each time (70%, 50%, 38%). A different ending each time adds 25%, up to double. The finisher's name and its bonus show under the hit counter.
+**In the air a tap keeps you up, a hold brings you down.** L L L keeps them at your height; L L H spikes them into the ground while you stay. H H H is a wide cleave, a rising cut that takes them with you, and a drive straight down. **Hold H** and he winds up a crash, aimed where you look: the longer you hold, the bigger the crater. Hold slide to come out of it sliding; a dash calls it off. Jump on an airborne Hollow to reset your air actions.
+**How they take it:** Hollows flinch, stagger, get thrown, held up, slammed, lie there and get up. They only stay in the air while you keep cutting, and then they drop at full speed. Brutes keep their feet until they are half beaten.
+
+**Captains** have a guard, the thin bar under their health. Until it breaks they cannot be lifted. Then launch them (L H), juggle them or execute them (H). Every cut in the air makes them heavier, until they drop and get up with a fresh guard.
+
 ## Getting about
 
 - **Keep moving:** hold a direction and he runs through his own swings, bending the way you point. A swing closes the gap to a Hollow up to about 6.5 m in front of him. Once a cut lands you can jump straight out of it.
@@ -46,9 +70,9 @@ Each Warden leaves a new way to move. Only the hook has a button of its own.
 |---|---|---|
 | Garm | **Rift Hook** | See above |
 | Neris | **Riptide** | Slide and keep the button held to ride a wave. It slows by itself, and every Hollow it takes gives some speed back. It carries you up the front of a building onto the roof. Jump sends it on without you, heavy crashes it |
-| Ashur | **Cinder Wings** | Hold jump while falling and fly where you look: down for speed, up for height. Embers burn what is below. Heavy dive-bombs, and the higher you start the bigger the crater |
+| Ashur | **Cinder Wings** | Hold jump while falling and fly where you look: down for speed, up for height. Embers burn what is below. Tap heavy for a burning cut from the wings; hold it to dive-bomb, and the higher you start the bigger the crater |
 | Viola | **Shatterstep** | Dash in the air, then jump: you kick off a pane of glass whichever way you push, at full speed. Two before you land |
-| Malik | **Black Comet** | Speed. From 26 m/s the army is torn off the ground and follows you, up to about 40,000 flat out. Let go of the movement keys and it goes past you as a tidal wave; heavy from the air is a meteor; light swings it round you. The full pull takes about 40 seconds to come back |
+| Malik | **Black Comet** | Speed. From 26 m/s the army is torn off the ground and follows you, up to about 40,000 flat out. Let go of the movement keys and it goes past you as a tidal wave; holding heavy in the air is a meteor; light swings it round you. The full pull takes about 40 seconds to come back |
 
 ## The hero
 
