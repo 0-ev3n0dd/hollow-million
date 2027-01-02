@@ -88,6 +88,24 @@ He has a new model in the same cel-shaded style, with a face that reacts in figh
 - **Each district is fiercer than the last.** From 100,000 left, whole ranks march on you: every 10,000 you kill adds a tenth of the map to the range they come from, so nobody has to be chased down at the end.
 - **Relics** change your skills, and every one you find is always active. Wardens carry five, vaults hold five and monuments give five. Nothing drops at random; the Relics screen says where each one is.
 
+## Skill tree
+
+Tab opens it. Seven branches on one map: wheel zooms, drag moves, Q and E go from branch to branch, your lock key shows it all. A number on a branch is how many things in it you can afford.
+
+| Branch | What is in it |
+|---|---|
+| **Blade** | Blade Rank, Mastery, Musou Arts, Killing Intent, and one node for each of the thirteen ways to end a combo. Each finisher has five levels, and the fifth changes what it does |
+| **Skills** | Three levels for each skill, then two forms of it with five levels each. Own both and use either: same key, same cost. Max both and you can fuse them into one skill that does what both did |
+| **Chains** | Every chain is learned and leveled on its own. The fifth level changes it. Each fused skill also makes the chains that use it 15% stronger |
+| **Movement** | Flash Step, Momentum, Sky Step (more jumps and dashes in the air), Long Slide, Slipstream (a perfect dodge bursts), Line Rider |
+| **Body** | Vitality, Second Wind, Iron Nerve, Blood of the Blade (finishers heal), and the blue bar: Deep Reserve, Hungry Blade, Follow Through |
+| **Boss Powers** | Five levels for everything the Wardens leave you. Rift Hook reaches 90 m, Riptide is 76 m wide, Cinder Wings burn 96 m wide, Shatterstep reaches 70 m, Black Comet pulls from 250 m. The fifth level adds something: the hook drags the whole pack, a second wave follows, a dive-bomb leaves the ground on fire, the panes explode, the crater keeps pulling |
+| **Fusions** | Eight that join two fused skills, or a fused skill and a maxed boss power |
+
+Movement opens after 1,000 kills, Boss Powers with the first Warden, Fusions with your first fused skill or maxed boss power.
+
+**Runs from before this tree** keep everything that still exists. Chains you could already do stay learned at level 1, and the essence you paid for skill levels past the third comes back to spend.
+
 ## Boss duels
 
 - **Deflect** as the gold ring closes on you, then press heavy to riposte. A red marker without a ring cannot be deflected: dash.
